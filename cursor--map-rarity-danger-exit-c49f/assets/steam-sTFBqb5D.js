@@ -1,0 +1,1 @@
+const n=()=>window.rrNative,t={canQuit:!0,init(e){n().onBlur(()=>e.scene&&e.scene.onBlur&&e.scene.onBlur())},earned(e){n().steam&&n().steam.achieve(e)},presence(e){n().steam&&n().steam.presence(e)},quit(){n().quit()}};export{t as adapter};

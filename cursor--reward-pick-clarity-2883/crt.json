@@ -1,0 +1,13 @@
+{
+  "bulge": 0.3,
+  "rgbShift": 0.001,
+  "scanDiv": 10,
+  "scanSpeed": 0.03,
+  "scan": 0.16,
+  "vignette": 1,
+  "glow": 0.4,
+  "glowRadius": 0.05,
+  "glowThreshold": 0.3,
+  "grid": 0.2,
+  "grain": 0.035
+}

@@ -1,0 +1,164 @@
+{
+  "overhaul": {
+    "branch": "overhaul",
+    "sha": "59d4d4a",
+    "subject": "Playtest site: checkout and setup-node v7 (Node 24)",
+    "when": "2026-12-17T16:50:16-08:00"
+  },
+  "cursor--mobile-overhaul-56a7": {
+    "branch": "cursor/mobile-overhaul-56a7",
+    "sha": "368718a",
+    "subject": "Pause: hide the pause screen behind its panels",
+    "when": "2026-12-19T01:41:35Z"
+  },
+  "cursor--card-gauntlet-56a7": {
+    "branch": "cursor/card-gauntlet-56a7",
+    "sha": "b7353ca",
+    "subject": "Any ability can take turns anywhere in a stack",
+    "when": "2026-12-19T00:02:47Z"
+  },
+  "cursor--buffs-and-effects-56a7": {
+    "branch": "cursor/buffs-and-effects-56a7",
+    "sha": "29d3dc3",
+    "subject": "Unlock stars: the BUFFS branch keeps its mods key",
+    "when": "2026-12-19T00:03:44Z"
+  },
+  "cursor--playtest-all-56a7": {
+    "branch": "cursor/playtest-all-56a7",
+    "sha": "66a75fc",
+    "subject": "Pause: hide the pause screen behind its panels",
+    "when": "2026-12-19T01:42:39Z"
+  },
+  "cursor--offline-play-56a7": {
+    "branch": "cursor/offline-play-56a7",
+    "sha": "22bb49e",
+    "subject": "Web builds work offline: a service worker caches the whole build on the first visit, so a reloaded tab or a home-screen icon opens with no connection; new builds replace the cache on the next online visit",
+    "when": "2026-12-19T01:42:01Z"
+  },
+  "cursor--phone-hud-and-map-1104": {
+    "branch": "cursor/phone-hud-and-map-1104",
+    "sha": "e02d502",
+    "subject": "Phones: the screen re-fits after turning the phone in the Home Screen app",
+    "when": "2026-12-21T04:45:23Z"
+  },
+  "cursor--map-rarity-danger-exit-c49f": {
+    "branch": "cursor/map-rarity-danger-exit-c49f",
+    "sha": "784d1ba",
+    "subject": "Rooms: a small EXIT marker at the top edge when the exit is out of view",
+    "when": "2026-12-22T08:06:30Z"
+  },
+  "cursor--slim-bar-danger-skulls-c49f": {
+    "branch": "cursor/slim-bar-danger-skulls-c49f",
+    "sha": "163bac5",
+    "subject": "Map bar: bigger, red danger skulls; the room badge fills with the rarity colour",
+    "when": "2026-12-21T14:42:24Z"
+  },
+  "cursor--calmer-hero-select-2883": {
+    "branch": "cursor/calmer-hero-select-2883",
+    "sha": "128d877",
+    "subject": "Select: bigger arrows/buttons off the edges, banner off the top, readable stats panel, contained card-select glow/sparkle, keep stats visible",
+    "when": "2026-12-23T03:14:41Z"
+  },
+  "cursor--unlocks-deblur-2883": {
+    "branch": "cursor/unlocks-deblur-2883",
+    "sha": "6a5f9b0",
+    "subject": "Unlocks: draw the nebula in the pixel style and calm the glow, killing the smooth blur",
+    "when": "2026-12-22T15:54:27Z"
+  },
+  "cursor--portrait-feel-onboarding-2883": {
+    "branch": "cursor/portrait-feel-onboarding-2883",
+    "sha": "78cddfd",
+    "subject": "DECK onboarding arrow: skip it where a relic icon sits",
+    "when": "2026-12-24T04:16:53Z"
+  },
+  "cursor--mobile-unlocks-drill-2883": {
+    "branch": "cursor/mobile-unlocks-drill-2883",
+    "sha": "47b39e9",
+    "subject": "Unlocks: portrait drill-in tech tree (tap a path, scroll one vertical tree)",
+    "when": "2026-12-23T02:25:46Z"
+  },
+  "cursor--pack-read-take-cue-2883": {
+    "branch": "cursor/pack-read-take-cue-2883",
+    "sha": "b2297d7",
+    "subject": "Pack: label the floor pack READ above and TAKE below so the pickup reads clearly",
+    "when": "2026-12-23T06:36:51Z"
+  },
+  "cursor--mystery-locked-heroes-a42c": {
+    "branch": "cursor/mystery-locked-heroes-a42c",
+    "sha": "d198aae",
+    "subject": "Select: locked heroes show as a mystery ? with no name until unlocked",
+    "when": "2026-12-24T03:33:49Z"
+  },
+  "cursor--playtest-combined-b5b0": {
+    "branch": "cursor/playtest-combined-b5b0",
+    "sha": "db5b546",
+    "subject": "Playtest preview: merge the defeat and results polish (#20)",
+    "when": "2026-12-24T07:47:45Z"
+  },
+  "cursor--portrait-hud-polish-2883": {
+    "branch": "cursor/portrait-hud-polish-2883",
+    "sha": "5bee340",
+    "subject": "Phone HUD upright: relic and fate icons beside DECK stay on screen",
+    "when": "2026-12-24T04:06:26Z"
+  },
+  "cursor--title-menu-calm-2883": {
+    "branch": "cursor/title-menu-calm-2883",
+    "sha": "ba09ddf",
+    "subject": "Title: the logo letters stay centred in every language",
+    "when": "2026-12-24T04:41:14Z"
+  },
+  "cursor--reward-pick-clarity-2883": {
+    "branch": "cursor/reward-pick-clarity-2883",
+    "sha": "1ed42c2",
+    "subject": "Rewards: the TAKE header waits until every card in the pack has landed",
+    "when": "2026-12-24T05:28:56Z"
+  },
+  "cursor--defeat-results-polish-2883": {
+    "branch": "cursor/defeat-results-polish-2883",
+    "sha": "ff034b3",
+    "subject": "Results sideways: a roll too big for under the tally runs in one row under the buttons, records move under the tally",
+    "when": "2026-12-24T06:12:38Z"
+  },
+  "cursor--screen-polish-notes-f117": {
+    "branch": "cursor/screen-polish-notes-f117",
+    "sha": "d072a74",
+    "subject": "Map: pair the room's rewards with ENTER",
+    "when": "2026-12-24T11:36:30Z"
+  },
+  "cursor--feel-and-flow-polish-3d34": {
+    "branch": "cursor/feel-and-flow-polish-3d34",
+    "sha": "f583af1",
+    "subject": "Deck: a COMBINE button and a choice to combine or keep both",
+    "when": "2026-12-24T12:38:30Z"
+  },
+  "cursor--sideways-hud-clear-floor-f117": {
+    "branch": "cursor/sideways-hud-clear-floor-f117",
+    "sha": "3af8194",
+    "subject": "HUD: fade the spell button and relic strip over a hero",
+    "when": "2026-12-24T12:48:38Z"
+  },
+  "cursor--full-screen-cutscenes-f117": {
+    "branch": "cursor/full-screen-cutscenes-f117",
+    "sha": "1f0dbd3",
+    "subject": "Run: dim the touch controls under the boss title card",
+    "when": "2026-12-24T13:09:43Z"
+  },
+  "cursor--shape-god-eye-sideways-f117": {
+    "branch": "cursor/shape-god-eye-sideways-f117",
+    "sha": "3d16beb",
+    "subject": "Bane pick: put the Shape God's eye beside the cards on sideways phones",
+    "when": "2026-12-24T13:48:07Z"
+  },
+  "cursor--playtest-latest-ab96": {
+    "branch": "cursor/playtest-latest-ab96",
+    "sha": "4a828e4",
+    "subject": "Playtest preview: merge the card system (#2, #3) into the combined build",
+    "when": "2026-12-25T06:03:50Z"
+  },
+  "cursor--phone-playtest-fixes-ab96": {
+    "branch": "cursor/phone-playtest-fixes-ab96",
+    "sha": "5a081be",
+    "subject": "Merge the card system (#2, #3) from the play build into the phone fixes",
+    "when": "2026-12-25T06:20:18Z"
+  }
+}
